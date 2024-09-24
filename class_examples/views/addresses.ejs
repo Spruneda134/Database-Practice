@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Example PhoneBook App</title>
+</head>
+<body>
+
+<h1>PhoneBook</h1>
+
+<h2>Address Book</h2>
+
+<ul>
+	<% for (let person of people) {%>
+	    <li>
+            <%=person.last_name%>, <%=person.first_name%>
+        </li>
+	<% } %>
+</ul>
+
+</body>
+</html>
