@@ -1,0 +1,18 @@
+
+
+UPDATE item
+SET name='Really Big Chair'
+WHERE id=3;
+
+
+INSERT INTO item (name, description, image_url, cost)
+Values ('me', 'Terrible.', 'https://mightypccleaner.com/wp-content/uploads/2021/06/url-https-7181891-768x512.jpg', 100);
+SELECT * FROM item';
+
+
+
+DELETE FROM item WHERE id>5;
+SELECT * FROM item;
+
+SELECT * FROM item, review WHERE item.id = review.item_id;
+
