@@ -13,7 +13,16 @@
 <ul>
 	<% for (let person of people) {%>
 	    <li>
-            <%=person.last_name%>, <%=person.first_name%>
+            <div><%=person.last_name%>, <%=person.first_name%></div>
+        <div>
+            Phone numbers: 
+            <ul>
+                <%for (let number of person.numbers) { %>
+                    <li>(<%=number.area_code%>) <%=number.exchange%>-<%=number.number%></li>
+                <% } %>
+            </ul>
+
+        </div>
         </li>
 	<% } %>
 </ul>
