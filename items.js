@@ -7,7 +7,7 @@ console.log("b4 connect");
 const db = await open({
     filename: 'shopping.sqlite',
     driver: sqlite3.Database
-})
+});
 console.log(db);
 
 
